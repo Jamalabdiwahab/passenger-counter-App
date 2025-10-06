@@ -1,0 +1,60 @@
+body {
+    background-image: url("https://images.unsplash.com/photo-1553184257-604db3e574a8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8dHJhaW4lMjBzdGF0aW9ufGVufDB8fDB8fHww");
+    background-size: cover;
+    background-position: center;
+    font-family: -apple-system, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+.container{
+    background-color: #fff;
+    width: 400px;
+    margin: 0 auto;
+    padding: 1em;
+    margin-top: 100px;
+    border-radius: 2em;
+
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 2em;
+}
+
+h2 {
+    font-size: 3em;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.btns{
+    display: flex;
+    gap: 2em;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#increment-btn {
+    background: darkred;
+}
+
+#save-btn {
+    background: darkgreen;
+}
+#save-el{
+   margin-top: 2em;
+   font-size: 1.3em;
+}
+#preventZero{
+    color: red;
+
+}
